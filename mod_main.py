@@ -36,12 +36,12 @@ def load_private_key_pem(path: str):
 
 
 # 2. CONFIGURATION SNOWFLAKE
-ACCOUNT = "HAB33465"  # SANS .snowflakecomputing.com
-USER = "puma"  # Ou votre email si clé associée à votre compte
+ACCOUNT = ""  # SANS .snowflakecomputing.com
+USER = ""  # Ou votre email si clé associée à votre compte
 PRIVATE_KEY_PATH = "rsa_key.p8"
-WAREHOUSE = "PUMA_WH_M"
-DATABASE = "TP_ANALYSE_RH_MAI"
-SCHEMA = "PUBLIC"
+WAREHOUSE = ""
+DATABASE = ""
+SCHEMA = ""
 
 # 3. CONNEXION SNOWFLAKE
 @st.cache_resource
